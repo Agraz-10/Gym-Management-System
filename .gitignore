@@ -1,0 +1,18 @@
+# Compiled class files
+*.class
+bin/
+
+# Logs
+*.log
+
+# IDE settings
+.vscode/
+.idea/
+*.iml
+
+# Package files
+*.jar
+*.war
+*.zip
+*.tar.gz
+*.rar
